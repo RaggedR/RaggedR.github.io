@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Robin's Visual Experiments</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #0a0c1c;
+    color: #e0e0e8;
+    font-family: 'Georgia', serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+  }
+
+  h1 {
+    font-size: 2.2em;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    margin-bottom: 10px;
+    color: #d4af37;
+  }
+
+  .subtitle {
+    font-size: 1em;
+    color: #888;
+    margin-bottom: 60px;
+    font-style: italic;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    width: 100%;
+  }
+
+  a.card {
+    display: block;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 30px;
+    transition: all 0.3s ease;
+  }
+
+  a.card:hover {
+    background: rgba(255, 255, 255, 0.07);
+    border-color: #d4af37;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(212, 175, 55, 0.1);
+  }
+
+  .card h2 {
+    font-size: 1.3em;
+    font-weight: 400;
+    color: #e0e0e8;
+    margin-bottom: 8px;
+  }
+
+  .card .tag {
+    display: inline-block;
+    font-size: 0.75em;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+    font-family: monospace;
+  }
+
+  .tag.generative { background: rgba(70, 130, 180, 0.3); color: #87ceeb; }
+  .tag.simulation { background: rgba(180, 70, 70, 0.3); color: #eb8787; }
+  .tag.game       { background: rgba(70, 180, 100, 0.3); color: #87eba0; }
+  .tag.geometry   { background: rgba(180, 130, 70, 0.3); color: #ebd087; }
+
+  .card p {
+    font-size: 0.9em;
+    color: #999;
+    line-height: 1.5;
+  }
+
+  footer {
+    margin-top: 80px;
+    font-size: 0.8em;
+    color: #555;
+  }
+
+  footer a { color: #888; }
+</style>
+</head>
+<body>
+
+<h1>Visual Experiments</h1>
+<p class="subtitle">generative art, simulations, and things that move</p>
+
+<div class="grid">
+
+  <a class="card" href="https://raggedr.github.io/hexstar/">
+    <h2>HexStar</h2>
+    <span class="tag generative">generative</span>
+    <span class="tag geometry">geometry</span>
+    <p>Psychedelic Islamic-Jewish geometric art. Hexagonal tessellation with Stars of David, interlace patterns, hue-cycling, and wave interference.</p>
+  </a>
+
+  <a class="card" href="https://raggedr.github.io/dmt/">
+    <h2>DMT</h2>
+    <span class="tag generative">generative</span>
+    <span class="tag geometry">geometry</span>
+    <p>Recursive geometry — Zentangle Paradox spirals and DMT tunnel vortices emerging from pure straight lines.</p>
+  </a>
+
+  <a class="card" href="https://raggedr.github.io/smoke-flow/">
+    <h2>Smoke Flow</h2>
+    <span class="tag simulation">simulation</span>
+    <p>Real-time GPU smoke flow simulation. Laminar-to-turbulent transition via Navier-Stokes equations.</p>
+  </a>
+
+  <a class="card" href="https://raggedr.github.io/reaction-diffusion-screensaver/">
+    <h2>Reaction-Diffusion</h2>
+    <span class="tag simulation">simulation</span>
+    <span class="tag generative">generative</span>
+    <p>Music-reactive Gray-Scott reaction-diffusion patterns — maze-like structures with beat-triggered ripples.</p>
+  </a>
+
+  <a class="card" href="https://raggedr.github.io/just-woke-up/">
+    <h2>Just Woke Up</h2>
+    <span class="tag game">game</span>
+    <p>You just woke up. You're not sure why. But you think it's good. Move through the dark. Find things. They bang.</p>
+  </a>
+
+</div>
+
+<footer>
+  <a href="https://github.com/RaggedR">github.com/RaggedR</a>
+</footer>
+
+</body>
+</html>
